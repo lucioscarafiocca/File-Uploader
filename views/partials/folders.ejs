@@ -1,0 +1,23 @@
+<% if (locals.folders) { locals.folders.forEach(element => { %>
+<div>
+  <%= element.name %>
+  <form action="/update/folder/<%=element.name%>" method="get">
+    <button>Update</button>
+  </form>
+  <form action="/delete/folder/<%=element.name%>" method="post">
+    <button>Delete</button>
+  </form>
+  <form
+    action="/<%=element.name%>/upload-file"
+    method="post"
+    enctype="multipart/form-data"
+  >
+    <input type="file" name="uploaded_file" />
+    <input type="text" placeholder="info" name="info" />
+    <button>Upload File</button>
+  </form>
+  <form action="/<%=element.name%>/files" method="get">
+    <button>See files</button>
+  </form>
+</div>
+<% }) } %>

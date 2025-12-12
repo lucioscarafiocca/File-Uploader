@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <% if (locals.auth) { %>
+    <form action="/new-folder" method="get">
+      <input type="submit" value="Create Folder" />
+    </form>
+    <%- include("./partials/folders") %> <% } %>
+    <p>Welcome</p>
+    <form action="/sign-up" method="get"><button>Sign Up</button></form>
+    <form action="/log-in" method="get"><button>Log In</button></form>
+    <form action="/log-out" method="get"><button>Log Out</button></form>
+  </body>
+</html>

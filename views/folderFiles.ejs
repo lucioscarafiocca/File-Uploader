@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <% files.forEach(element => { %>
+    <div>Name : <%= element.name %></div>
+    <div>Date uploaded : <%= element.CreatedAt %></div>
+    <div>Size: <%= element.size %> Bytes</div>
+    <form action="/download/<%= element.name %>" method="get">
+      <button>Download</button>
+    </form>
+    <% }) %>
+  </body>
+</html>

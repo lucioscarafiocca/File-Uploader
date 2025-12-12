@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="/update/folder" method="post">
+      <input type="text" value="<%= name %>" name="name" />
+      <button>Update</button>
+      <input type="hidden" value="<%= name %>" name="previousName" />
+    </form>
+  </body>
+</html>
